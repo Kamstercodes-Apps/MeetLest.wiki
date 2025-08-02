@@ -10,7 +10,7 @@
 - arm64-v8a
 - armeabi-v7a
 
-*Old ChromeOS / Chromebook versions aren't supported! No support for Emulators*
+*Old ChromeOS / Chromebook versions aren't supported! No support for Emulators (x86, x86_64)*
 
 Download the *.apk* file and save it to a location like **Downloads**.
 Open the file. If there is the error Allow install unknown apps, go to:
